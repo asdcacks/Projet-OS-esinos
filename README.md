@@ -50,7 +50,7 @@ Menu interactif :
 python esinos.py
 ```
 
-Démonstration complète, sans interaction (utile pour la soutenance) :
+Démonstration complète, sans interaction\ :
 
 ```
 python esinos.py --demo
